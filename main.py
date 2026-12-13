@@ -1,4 +1,3 @@
-import random
 from input_utils import input_array_size
 from menu import create_array_menu, functions_menu
 from array_operations import view_array

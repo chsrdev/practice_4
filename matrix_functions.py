@@ -1,6 +1,6 @@
 from array_operations import view_array
 
-def func_6(matrix):
+def func_6(matrix: list[list[int]]):
     print("\n[Функция 6] Сумма элементов каждой строки и каждого столбца:")
     for i, row in enumerate(matrix):
         print(f"Строка {i}: {sum(row)}")
@@ -11,7 +11,7 @@ def func_6(matrix):
         print(f"Столбец {j}: {col_sum}")
 
 
-def func_19(matrix):
+def func_19(matrix: list[list[int]]):
     print("\n[Функция 19] Поменять местами первый и последний столбец:")
     if len(matrix[0]) < 2:
         print("В массиве всего один столбец — менять нечего.")
@@ -22,7 +22,7 @@ def func_19(matrix):
     view_array(matrix)
 
 
-def func_23(matrix):
+def func_23(matrix: list[list[int]]):
     print("\n[Функция 23] Сумма элементов на главной диагонали:")
     diag_len = min(len(matrix), len(matrix[0]))
     diag_elements = [matrix[i][i] for i in range(diag_len)]
@@ -30,7 +30,7 @@ def func_23(matrix):
     print(f"Сумма: {sum(diag_elements)}")
 
 
-def func_29(matrix):
+def func_29(matrix: list[list[int]]):
     print("\n[Функция 29] Замена элементов, меньших суммы первой строки:")
     first_row_sum = sum(matrix[0])
     print(f"Сумма элементов первой строки: {first_row_sum}")
@@ -42,7 +42,7 @@ def func_29(matrix):
     view_array(matrix)
 
 
-def func_31(matrix):
+def func_31(matrix: list[list[int]]):
     print("\n[Функция 31] Сумма положительных элементов в строках без нулей:")
     total = 0
     for i, row in enumerate(matrix):

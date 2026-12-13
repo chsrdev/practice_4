@@ -1,7 +1,7 @@
-from matrix_functions import *
+from matrix_functions import func_19, func_23, func_29, func_31, func_6
 from array_operations import create_array_manual, create_array_auto
 
-def functions_menu(matrix):
+def functions_menu(matrix: list[list[int]]):
     if matrix is None:
         print("Массив ещё не создан! Сначала выполните пункты 1 и 2.")
         return
@@ -33,7 +33,7 @@ def functions_menu(matrix):
             print("Некорректный ввод. Введите букву от а до е.")
 
 
-def create_array_menu(rows, cols, current_matrix):
+def create_array_menu(rows: int, cols: int, current_matrix: list[list[int]]):
     if rows is None or cols is None:
         print("Сначала задайте размер массива (пункт 1)!")
         return current_matrix

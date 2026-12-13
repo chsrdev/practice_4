@@ -1,6 +1,6 @@
 import random
 
-def create_array_manual(rows, cols):
+def create_array_manual(rows: int, cols: int):
     matrix = []
     for i in range(rows):
         row = []
@@ -16,11 +16,11 @@ def create_array_manual(rows, cols):
     return matrix
 
 
-def create_array_auto(rows, cols):
+def create_array_auto(rows: int, cols: int):
     return [[random.randint(0, 100) for _ in range(cols)] for _ in range(rows)]
 
 
-def view_array(matrix):
+def view_array(matrix: list[list[int]]):
     if matrix is None:
         print("Массив ещё не создан! Сначала выполните пункты 1 и 2.")
         return
