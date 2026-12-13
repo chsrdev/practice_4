@@ -17,7 +17,7 @@ def create_array_manual(rows, cols):
 
 
 def create_array_auto(rows, cols):
-    return [[random.randint(-100, 100) for _ in range(cols)] for _ in range(rows)]
+    return [[random.randint(0, 100) for _ in range(cols)] for _ in range(rows)]
 
 
 def view_array(matrix):
